@@ -1,0 +1,146 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    
+}
+
+.min-100vh{
+    min-height: 100vh;
+}
+
+.items-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1440px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.row{
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    row-gap: 80px;
+    
+}
+h1{
+    display: flex;
+    font-family: DM Sans;
+font-weight: 700;
+font-size: 42px;
+line-height: 52px;
+color: #1E0E62;
+
+}
+p{
+    display: flex;
+    font-family: DM Sans;
+font-weight: 500;
+font-size: 18px;
+line-height: 28px;
+color: #15143966;
+
+
+}
+.text-center{
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   row-gap: 10px;
+  
+    
+}
+
+.content{
+    display: flex;
+    width: 270px;
+    height: 160px;
+    background-color: #EBEAED;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.all-content {
+    display: flex;
+    flex-wrap: wrap; 
+    box-sizing: border-box;
+    width: 90%;
+    row-gap: 12px;
+}
+
+.col-3 {
+    width: 25%; 
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box; 
+}
+
+
+
+@media (max-width: 992px) {
+    .col-3 {
+        width: 50%; 
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+    .content {
+        width: 100%;
+        height: 140px;
+    }
+    .all-content {
+        width: 100%;
+        row-gap: 16px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .row {
+        flex-direction: column;
+        row-gap: 40px;
+    }
+    .col-3 {
+        width: 100%; 
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .content {
+        width: 100%;
+        height: 120px;
+    }
+    h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    p {
+        font-size: 1rem;
+        text-align: center;
+    }
+    .all-content {
+        width: 100%;
+        row-gap: 12px;
+    }
+}
+
+
+
+
+
